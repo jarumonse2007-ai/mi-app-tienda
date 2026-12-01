@@ -1,0 +1,54 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "app-release (1).apk": {
+    "hash": "d136ae21bfdb28e99c4b649792590a82ba91368833987c3dc37c038f2d29d1d0",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.READ_PHONE_STATE",
+        null
+      ],
+      [
+        "android.permission.VIBRATE",
+        null
+      ],
+      [
+        "com.google.android.c2dm.permission.RECEIVE",
+        null
+      ],
+      [
+        "co.median.android.qdkbnya.permission.C2D_MESSAGE",
+        null
+      ],
+      [
+        "co.median.android.qdkbnya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "co.median.android.qdkbnya",
+    "versionCode": 3,
+    "name": "APP tuto",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 36,
+    "sig": "803e82af9da8d15569e93165862c96b6",
+    "signer": "b3ede6a6ef0ca85e6da58e60aec1051b2290c419c16453200272991a06b91b11",
+    "size": 9629084,
+    "apkName": "app-release (1).apk",
+    "added": 1796103660.460194
+  }
+}
